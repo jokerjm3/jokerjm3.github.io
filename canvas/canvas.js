@@ -8,4 +8,4 @@ canvas.height=height;
 canvas.style.background="#32ad9d";
 context.fillStyle="#2d17ad";
 
-context.fillRect(500,500,100,100);
+context.fillRect((width / 2) - 50, (height / 2) - 50, 100, 100);
