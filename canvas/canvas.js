@@ -1,5 +1,5 @@
 let canvas=document.getElementById("canvas");
-let context=canvas.getContext(2d);
+let context=canvas.getContext("2d");
 
 let height=window.innerHeight;
 let width=window.innerWidth;
